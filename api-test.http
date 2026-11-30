@@ -1,0 +1,42 @@
+
+### 1. CREATE NOTE - POST
+### Create Note
+POST http://localhost:8081/api/notes
+Content-Type: application/json
+
+{
+    "title": "NotesAPI Demo",
+    "content": "Demonstrating REST API CRUD operations using Spring Boot and MongoDB.",
+    "category": "Backend Development"
+}
+
+
+### 2. GET ALL NOTES - GET
+GET http://localhost:8081/api/notes
+
+
+### 3. GET NOTE BY ID - GET
+GET http://localhost:8081/api/notes/6b0d290daa241dcde22c748c
+
+
+### 4. UPDATE NOTE - PUT
+PUT http://localhost:8081/api/notes/6b0d290daa241dcde22c748c
+Content-Type: application/json
+
+{
+    "title": "Java Placement Preparation",
+    "content": "Practicing Java coding problems, arrays, strings, SQL and interview questions.",
+    "category": "Career Preparation"
+}
+
+
+### 5. VERIFY UPDATED NOTE - GET
+GET http://localhost:8081/api/notes/6b0d290daa241dcde22c748c
+
+
+### 6. DELETE NOTE - DELETE
+DELETE http://localhost:8081/api/notes/6b0d290daa241dcde22c748c
+
+
+### 7. VERIFY DELETION - GET
+GET http://localhost:8081/api/notes
